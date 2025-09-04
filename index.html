@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#ffd700">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>MASTER - تحميل التطبيقات والبرامج</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">MASTER</a>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#apps">التطبيقات</a></li>
+                <li><a href="#download">تحميل</a></li>
+            </ul>
+            <a href="#download" class="download-btn">حمل الآن</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>MASTER</h1>
+            <p>تحميل أفضل التطبيقات والبرامج المتخصصة للموبايل</p>
+            <a href="#apps" class="cta-btn">تحميل التطبيقات</a>
+        </div>
+    </section>
+
+    <!-- Apps Section -->
+    <section class="section" id="apps">
+        <h2 class="section-title">تطبيقاتنا المجانية</h2>
+        <div class="cards-grid">
+            <div class="card animate-on-scroll">
+                <img src="images/qr-app.png" alt="MASTER QR App" class="card-image">
+                <h3>MASTER QR</h3>
+                <p>تطبيق متخصص في قراءة وصنع الباركود والكيو آر بأعلى جودة وسهولة مع التحكم الكامل في كل شيء. يوفر مسح سريع ودقيق للرموز مع إمكانيات إنشاء متقدمة.</p>
+                
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1.5rem; border-radius: 15px; margin: 1.5rem 0;">
+                    <h4 style="color: var(--gold); margin-bottom: 1rem; font-size: 1.3rem;">مميزات التطبيق:</h4>
+                    <ul style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.8;">
+                        <li>قراءة فورية للرموز</li>
+                        <li>إنشاء رموز مخصصة</li>
+                        <li>حفظ التاريخ والمفضلة</li>
+                        <li>مشاركة سهلة وسريعة</li>
+                        <li>واجهة عربية بالكامل</li>
+                        <li>يعمل بدون إنترنت</li>
+                    </ul>
+                </div>
+                
+                <a href="#" onclick="downloadApp('qr')" class="card-btn" style="background: var(--gold); color: var(--primary-black); font-size: 1.3rem; padding: 1.5rem 3rem;">
+                    📱 تحميل مجاني للأندرويد
+                </a>
+            </div>
+            
+            <div class="card animate-on-scroll">
+                <img src="images/converter-app.jpg" alt="MASTER CONVERTER App" class="card-image">
+                <h3>MASTER CONVERTER</h3>
+                <p>تطبيق تحويل شامل في كل شيء - الوزن، القوة، الطول، المساحة وكل ما يمكن تحويل وحدته. يحتوي على آلة حاسبة علمية وعادية متطورة.</p>
+                
+                <div style="background: rgba(255, 215, 0, 0.1); padding: 1.5rem; border-radius: 15px; margin: 1.5rem 0;">
+                    <h4 style="color: var(--gold); margin-bottom: 1rem; font-size: 1.3rem;">مميزات التطبيق:</h4>
+                    <ul style="color: var(--text-gray); font-size: 1.1rem; line-height: 1.8;">
+                        <li>تحويل جميع الوحدات</li>
+                        <li>حاسبة علمية متقدمة</li>
+                        <li>واجهة سهلة الاستخدام</li>
+                        <li>دقة عالية في النتائج</li>
+                        <li>تحويل العملات المباشر</li>
+                        <li>حفظ العمليات السابقة</li>
+                    </ul>
+                </div>
+                
+                <a href="#" onclick="downloadApp('converter')" class="card-btn" style="background: var(--gold); color: var(--primary-black); font-size: 1.3rem; padding: 1.5rem 3rem;">
+                    🔄 تحميل مجاني للأندرويد
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Instructions Section -->
+    <section class="section" id="download">
+        <h2 class="section-title">كيفية التحميل</h2>
+        <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <h3 style="color: var(--gold); text-align: center; margin-bottom: 2rem;">خطوات التحميل والتثبيت</h3>
+            
+            <div style="background: rgba(255, 215, 0, 0.1); padding: 2rem; border-radius: 15px;">
+                <ol style="color: var(--text-gray); font-size: 1.2rem; line-height: 2; text-align: right;">
+                    <li style="margin-bottom: 1rem;">اضغط على زر "تحميل مجاني للأندرويد"</li>
+                    <li style="margin-bottom: 1rem;">انتظر حتى يكتمل تحميل ملف APK</li>
+                    <li style="margin-bottom: 1rem;">افتح ملف التحميل من إشعارات الهاتف</li>
+                    <li style="margin-bottom: 1rem;">اسمح بتثبيت التطبيقات من مصادر غير معروفة</li>
+                    <li style="margin-bottom: 1rem;">اضغط على "تثبيت" وانتظر اكتمال العملية</li>
+                    <li>استمتع بالتطبيق مجاناً!</li>
+                </ol>
+            </div>
+            
+            <div style="background: rgba(255, 0, 0, 0.1); padding: 1.5rem; border-radius: 15px; margin-top: 2rem; border: 2px solid rgba(255, 0, 0, 0.3);">
+                <h4 style="color: #ff6b6b; margin-bottom: 1rem; text-align: center;">⚠️ تنبيه مهم</h4>
+                <p style="color: var(--text-gray); text-align: center; font-size: 1.1rem;">
+                    تأكد من تحميل التطبيقات من هذا الموقع الرسمي فقط لضمان الأمان والجودة
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section">
+            <p>&copy; 2024 MASTER. جميع الحقوق محفوظة.</p>
+            <p style="margin-top: 1rem; color: var(--gold);">تطبيقات مجانية وآمنة 100%</p>
+            <div class="footer-links">
+                <a href="#apps">التطبيقات</a>
+                <a href="#download">كيفية التحميل</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
